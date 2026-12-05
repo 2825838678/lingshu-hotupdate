@@ -1,10 +1,10 @@
 {
   "versionCode": 147,
   "versionName": "3.2.65",
-  "apkUrl": "https://aka.doubaocdn.com/s/e0vn2icjqZ",
-  "sha256": "c8f654a19eb531fb82f3d83d5262fb6223c280940022f5d7730cbfd3bba38578",
+  "apkUrl": "https://aka.doubaocdn.com/s/DokGKx8j4Y",
+  "sha256": "42b4e26f1f0f0e290d97c336476055daf200af0a75de494160b7f7c3549158ee",
   "force": false,
-  "notes": "灵枢 Git 热更：3.2.65 + v5 舞台资源（镜台/绘光/莫奈），清单从 GitHub raw 读取，Web 包走 CDN。",
+  "notes": "灵枢全面优化版：Git 清单即时刷新、Web 包缺包自愈、日志上传测试入口；3.2.65 + v5 舞台资源。",
   "webVersion": "2026.12.05-3.2.65-git1",
   "webUrl": "https://aka.doubaocdn.com/s/wKWmhNSBbh",
   "webSha256": "836d9a22718eab46751c06a60da625d0244b3567d668790bd064e161c9beab16",
