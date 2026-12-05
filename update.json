@@ -4,7 +4,7 @@
   "apkUrl": "https://aka.doubaocdn.com/s/e0vn2icjqZ",
   "sha256": "c8f654a19eb531fb82f3d83d5262fb6223c280940022f5d7730cbfd3bba38578",
   "force": false,
-  "notes": "灵枢 Git 热更：3.2.65 + v5 舞台资源（镜台/绘光/莫奈），清单从 GitHub raw 读取。",
+  "notes": "灵枢 Git 热更：3.2.65 + v5 舞台资源（镜台/绘光/莫奈），清单从 GitHub raw 读取，Web 包走 CDN。",
   "webVersion": "2026.12.05-3.2.65-git1",
   "webUrl": "https://aka.doubaocdn.com/s/wKWmhNSBbh",
   "webSha256": "836d9a22718eab46751c06a60da625d0244b3567d668790bd064e161c9beab16",
