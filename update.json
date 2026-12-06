@@ -1,11 +1,11 @@
 {
-  "versionCode": 3430,
-  "versionName": "3.4.30",
-  "apkUrl": "https://aka.doubaocdn.com/s/sLCjCTDyxm",
-  "sha256": "cdbfba96db226b718f06c4170254f1a11f68f9217289e89cb99c4661ca2126d7",
+  "versionCode": 3438,
+  "versionName": "3.4.38",
+  "apkUrl": "https://aka.doubaocdn.com/s/BCqCO92SVp",
+  "sha256": "7759bf5469cbbf8ca4887b8160d0b138a86b2c9291943de34e2bddaa03cf8341",
   "apkMode": "auto",
   "force": false,
-  "notes": "3.4.30：播放器、舞台、视觉层全部改为原生实现。GLSurfaceView + OpenGL ES 2.0 四主题背景，Canvas 封面与歌词，不再创建 WebView，不再安装 Folia Renderer 伴包，不再依赖 VirtualDisplay。宿主仍为 com.shen.bbhost，播放器继续在 BlackBox 虚拟空间热更。",
+  "notes": "3.4.38：沉浸舞台按旧 Folia 莫奈构图重排，左侧歌手/歌名/MONET 与歌词，右侧封面；SeekRingView 金色进度环贴封面外沿，封面底图铺满并去掉 GLSL 块状纹理；歌词逐字填充不再断字重。",
   "webMode": "disabled",
-  "seed": "2026.12.06-3.4.30-native-stage"
+  "seed": "2026.12.06-3.4.38-native-stage"
 }
