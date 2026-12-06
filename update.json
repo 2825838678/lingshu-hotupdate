@@ -4,11 +4,11 @@
   "apkUrl": "https://aka.doubaocdn.com/s/owJEJYYybU",
   "sha256": "dd482d25e57f17db6cf83a9765d9908461867b3b4d8fb61a26dd421503980882",
   "apkMode": "auto",
-  "force": false,
-  "notes": "宿主内 BlackBox 虚拟安装播放器：APK 不再经过 PackageInstaller/CAEDC；虚拟容器 WebView 超时缩短到 6 秒，失败自动退回原生舞台。",
+  "force": true,
+  "notes": "宿主内 BlackBox 虚拟安装：宿主 1.0.47/1.0.30 已内嵌 3.2.67，本次 force+新 seed 再走一次同版本虚拟覆盖，验证不经过 PackageInstaller/CAEDC 的热更链。",
   "webVersion": "2026.12.05-3.2.65-git1",
   "webUrl": "https://aka.doubaocdn.com/s/wKWmhNSBbh",
   "webSha256": "836d9a22718eab46751c06a60da625d0244b3567d668790bd064e161c9beab16",
   "webMode": "auto",
-  "seed": "2026.12.06-3.2.67-virtual-r1"
+  "seed": "2026.12.06-3.2.67-inhost-r2"
 }
