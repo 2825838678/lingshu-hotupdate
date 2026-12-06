@@ -1,11 +1,11 @@
 {
-  "versionCode": 3429,
-  "versionName": "3.4.29",
-  "apkUrl": "https://aka.doubaocdn.com/s/nkUbHOVKgq",
-  "sha256": "7642c041fee37d28cbb465abd2751e3884f85d3113e829e02f52d9c4c5ef375c",
+  "versionCode": 3430,
+  "versionName": "3.4.30",
+  "apkUrl": "https://aka.doubaocdn.com/s/sLCjCTDyxm",
+  "sha256": "cdbfba96db226b718f06c4170254f1a11f68f9217289e89cb99c4661ca2126d7",
   "apkMode": "auto",
   "force": false,
-  "notes": "3.4.29：播放器、舞台、视觉层全部改为原生实现。GLSurfaceView + OpenGL ES 2.0 四主题背景，Canvas 封面与歌词，不再创建 WebView，不再安装 Folia Renderer 伴包，不再依赖 VirtualDisplay。宿主仍为 com.shen.bbhost，播放器继续在 BlackBox 虚拟空间热更。",
+  "notes": "3.4.30：播放器、舞台、视觉层全部改为原生实现。GLSurfaceView + OpenGL ES 2.0 四主题背景，Canvas 封面与歌词，不再创建 WebView，不再安装 Folia Renderer 伴包，不再依赖 VirtualDisplay。宿主仍为 com.shen.bbhost，播放器继续在 BlackBox 虚拟空间热更。",
   "webMode": "disabled",
-  "seed": "2026.12.06-3.4.29-native-stage"
+  "seed": "2026.12.06-3.4.30-native-stage"
 }
