@@ -1,14 +1,14 @@
 {
-  "versionCode": 150,
-  "versionName": "3.2.68",
-  "apkUrl": "https://aka.doubaocdn.com/s/6XiVMHPM0Y",
-  "sha256": "4799cd24f8a60391681eae85da73a66d8ad421ae0a969c687f7ef3ab27461f94",
+  "versionCode": 151,
+  "versionName": "3.2.69",
+  "apkUrl": "https://aka.doubaocdn.com/s/R9es9Iv2MZ",
+  "sha256": "c47e1be2b053b4588d1399afb2c90f3566515c7981ce79a10d5ba5c96190ef97",
   "apkMode": "auto",
   "force": false,
-  "notes": "3.2.68：宿主 sharedUserId=android.uid.system，虚拟播放器 UID=1000，Android 14 WebViewFactory 直接拒绝 WebView。本版在 UID 0/1000/1001/1002/1027 下不再创建 StageView/WebView/StageServer，直接进入原生舞台；商籁/莫奈/镜台/绘光保留原生档位差异，不再 6 秒黑屏。",
+  "notes": "3.2.69：播放器仍在宿主 BlackBox 虚拟空间热更；Folia 不再由 UID 1000 直接创建 WebView，而是由宿主内置的普通 UID 伴随包 com.shen.folia.render 通过 VirtualDisplay 渲染，StageView 用 TextureView 接回画面。Renderer 未安装/启动失败时自动回退原生舞台。",
   "webVersion": "2026.12.05-3.2.65-git1",
   "webUrl": "https://aka.doubaocdn.com/s/wKWmhNSBbh",
   "webSha256": "836d9a22718eab46751c06a60da625d0244b3567d668790bd064e161c9beab16",
   "webMode": "auto",
-  "seed": "2026.12.06-3.2.68-native"
+  "seed": "2026.12.06-3.2.69-remote-renderer"
 }
