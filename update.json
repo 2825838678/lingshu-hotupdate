@@ -1,8 +1,8 @@
 {
   "versionCode": 151,
   "versionName": "3.2.69",
-  "apkUrl": "https://aka.doubaocdn.com/s/R9es9Iv2MZ",
-  "sha256": "c47e1be2b053b4588d1399afb2c90f3566515c7981ce79a10d5ba5c96190ef97",
+  "apkUrl": "https://aka.doubaocdn.com/s/BVVQMROK5l",
+  "sha256": "9aed86a0757d37108f0580a233429225f185f49d15a1cb2c2ce6d7614fe95b10",
   "apkMode": "auto",
   "force": false,
   "notes": "3.2.69：播放器仍在宿主 BlackBox 虚拟空间热更；Folia 不再由 UID 1000 直接创建 WebView，而是由宿主内置的普通 UID 伴随包 com.shen.folia.render 通过 VirtualDisplay 渲染，StageView 用 TextureView 接回画面。Renderer 未安装/启动失败时自动回退原生舞台。",
