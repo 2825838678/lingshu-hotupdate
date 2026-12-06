@@ -1,12 +1,14 @@
 {
-  "versionCode": 147,
-  "versionName": "3.2.65",
-  "apkUrl": "https://aka.doubaocdn.com/s/U76qhXyoef",
-  "sha256": "449789dfb57320af0f747862e8236537a3c7373576400c0c8ad062b5e50779c4",
+  "versionCode": 148,
+  "versionName": "3.2.66",
+  "apkUrl": "https://aka.doubaocdn.com/s/IfzoLfM4eh",
+  "sha256": "796afa25760a967c180163799c1d795c0b1b8c35664e3a912fcf5792b9630f50",
+  "apkMode": "auto",
   "force": false,
-  "notes": "灵枢全面优化版：Git 清单即时刷新、Web 包缺包自愈、日志上传测试入口；3.2.65 + v5 舞台资源。",
+  "notes": "更新链路整体重写：Web 舞台始终自动热更；APK 通道独立，ROM 拒绝后 24 小时熔断，不再反复撞 CAEDC，也不影响舞台加载。",
   "webVersion": "2026.12.05-3.2.65-git1",
   "webUrl": "https://aka.doubaocdn.com/s/wKWmhNSBbh",
   "webSha256": "836d9a22718eab46751c06a60da625d0244b3567d668790bd064e161c9beab16",
-  "seed": "2026.12.05-3.2.65-git1"
+  "webMode": "auto",
+  "seed": "2026.12.06-3.2.66-r1"
 }
