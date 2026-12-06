@@ -1,14 +1,11 @@
 {
-  "versionCode": 151,
-  "versionName": "3.2.69",
-  "apkUrl": "https://aka.doubaocdn.com/s/BVVQMROK5l",
-  "sha256": "9aed86a0757d37108f0580a233429225f185f49d15a1cb2c2ce6d7614fe95b10",
+  "versionCode": 3429,
+  "versionName": "3.4.29",
+  "apkUrl": "https://aka.doubaocdn.com/s/nkUbHOVKgq",
+  "sha256": "7642c041fee37d28cbb465abd2751e3884f85d3113e829e02f52d9c4c5ef375c",
   "apkMode": "auto",
   "force": false,
-  "notes": "3.2.69：播放器仍在宿主 BlackBox 虚拟空间热更；Folia 不再由 UID 1000 直接创建 WebView，而是由宿主内置的普通 UID 伴随包 com.shen.folia.render 通过 VirtualDisplay 渲染，StageView 用 TextureView 接回画面。Renderer 未安装/启动失败时自动回退原生舞台。",
-  "webVersion": "2026.12.05-3.2.65-git1",
-  "webUrl": "https://aka.doubaocdn.com/s/wKWmhNSBbh",
-  "webSha256": "836d9a22718eab46751c06a60da625d0244b3567d668790bd064e161c9beab16",
-  "webMode": "auto",
-  "seed": "2026.12.06-3.2.69-remote-renderer"
+  "notes": "3.4.29：播放器、舞台、视觉层全部改为原生实现。GLSurfaceView + OpenGL ES 2.0 四主题背景，Canvas 封面与歌词，不再创建 WebView，不再安装 Folia Renderer 伴包，不再依赖 VirtualDisplay。宿主仍为 com.shen.bbhost，播放器继续在 BlackBox 虚拟空间热更。",
+  "webMode": "disabled",
+  "seed": "2026.12.06-3.4.29-native-stage"
 }
