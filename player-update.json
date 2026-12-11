@@ -2,6 +2,17 @@
   "seed": "20261211-yplus-player-5.1.51",
   "apkUrl": "https://aka.doubaocdn.com/s/7vAp3mraFp",
   "version": "5.1.51",
-  "pushTime": "2026-12-11 09:48",
-  "mode": "1"
+  "pushTime": "2026-12-11 10:22",
+  "mode": "1",
+  "lanes": [
+    {
+      "id": "player",
+      "pkg": "com.shen.playui",
+      "seed": "20261211-yplus-player-5.1.51",
+      "apkUrl": "https://aka.doubaocdn.com/s/7vAp3mraFp",
+      "version": "5.1.51",
+      "pushTime": "2026-12-11 10:22",
+      "mode": "1"
+    }
+  ]
 }
