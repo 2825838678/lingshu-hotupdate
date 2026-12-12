@@ -1,17 +1,17 @@
 {
-  "seed": "20261212-yplus-player-5.1.66",
-  "apkUrl": "https://aka.doubaocdn.com/s/uO7B3zti0v",
-  "version": "5.1.66",
-  "pushTime": "2026-12-12 16:55",
+  "seed": "20261212-yplus-player-5.1.67",
+  "apkUrl": "https://aka.doubaocdn.com/s/Xze5wQK2sn",
+  "version": "5.1.67",
+  "pushTime": "2026-12-12 17:47",
   "mode": "1",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261212-yplus-player-5.1.66",
-      "apkUrl": "https://aka.doubaocdn.com/s/uO7B3zti0v",
-      "version": "5.1.66",
-      "pushTime": "2026-12-12 16:55",
+      "seed": "20261212-yplus-player-5.1.67",
+      "apkUrl": "https://aka.doubaocdn.com/s/Xze5wQK2sn",
+      "version": "5.1.67",
+      "pushTime": "2026-12-12 17:47",
       "mode": "1"
     }
   ]
