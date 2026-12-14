@@ -1,17 +1,18 @@
 {
   "seed": "20261214-yplus-player-5.1.74",
-  "apkUrl": "https://aka.doubaocdn.com/s/i3QaTHOqaU",
+  "apkUrl": "https://aka.doubaocdn.com/s/b8gfhlWqEH",
   "version": "5.1.74",
-  "pushTime": "2026-12-14 12:30",
+  "pushTime": "2026-12-14 13:58",
   "mode": "1",
+  "note": "车机 VM 禁止侧载，车机升级走应用商店内测；本通道仅对手机/公开渠道有效",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
       "seed": "20261214-yplus-player-5.1.74",
-      "apkUrl": "https://aka.doubaocdn.com/s/i3QaTHOqaU",
+      "apkUrl": "https://aka.doubaocdn.com/s/b8gfhlWqEH",
       "version": "5.1.74",
-      "pushTime": "2026-12-14 12:30",
+      "pushTime": "2026-12-14 13:58",
       "mode": "1"
     }
   ]
