@@ -1,18 +1,18 @@
 {
-  "seed": "20261216-yplus-player-5.1.85",
-  "apkUrl": "https://aka.doubaocdn.com/s/d0rqReVF9D",
-  "version": "5.1.85",
-  "pushTime": "2026-12-16 15:20",
+  "seed": "20261216-yplus-player-5.1.87",
+  "apkUrl": "https://aka.doubaocdn.com/s/DfCl2anuqU",
+  "version": "5.1.87",
+  "pushTime": "2026-12-16 18:05",
   "mode": "auto",
-  "note": "5.1.85 热更验证版（versionCode 5094→5095，仅版本号+1）：车机经宿主内部虚拟安装更新（BlackBox installPackageAsUser），不触发系统安装器/CAEDC",
+  "note": "5.1.87 全面检查整改：uid1000 WebView 预置+失败可重试、媒体播控改宿主包身份、禁用 file:// 跨应用、封面缓存目录重建、日志粘贴 400 重试",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261216-yplus-player-5.1.85",
-      "apkUrl": "https://aka.doubaocdn.com/s/d0rqReVF9D",
-      "version": "5.1.85",
-      "pushTime": "2026-12-16 15:20",
+      "seed": "20261216-yplus-player-5.1.87",
+      "apkUrl": "https://aka.doubaocdn.com/s/DfCl2anuqU",
+      "version": "5.1.87",
+      "pushTime": "2026-12-16 18:05",
       "mode": "auto"
     }
   ]
