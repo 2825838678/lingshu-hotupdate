@@ -1,20 +1,20 @@
 {
-  "seed": "20261216-yplus-player-5.1.90-r2",
-  "apkUrl": "https://aka.doubaocdn.com/s/sqm7UKfZol",
-  "version": "5.1.90",
-  "sha256": "de021d9dc9ee59c11253a242c360ad2dfca3d36f1ee9110fee47b8d5bb713128",
-  "pushTime": "2026-12-16 21:05",
+  "seed": "20261216-yplus-player-5.1.91",
+  "apkUrl": "https://aka.doubaocdn.com/s/FI4jDhbIaW",
+  "version": "5.1.91",
+  "sha256": "341fb840c8441db50c40bc5b9fd29844dccc4b27357603e49c5b0df6d9c9a717",
+  "pushTime": "2026-12-16 21:32",
   "mode": "auto",
-  "note": "5.1.90 氛围灯带与小蓝灯取证：BLE 扫描改为无过滤（修复 Android 14 两轮 n=0 扫不到灯带）、广播名自动对齐 MELK/ELK-BLEDOM/Triones 协议、去掉扫描冷却；小蓝灯只读探测压缩到 260 行内，输出全部 CarProperty 紧凑表、候选包 APK 路径与导出服务/车控权限、car_service 属性命令与厂商配置命中",
+  "note": "5.1.91：独立非特权渲染进程 + IPC（helper 未装/绑定失败自动回退本地 WebView）；日志回传增加 ntfy.mzte.de 第三实例、c-net/dpaste 整包兜底、30s/2min/10min/30min 重试与 diag_pending 自动补发、明文 latest 落盘，并保留 5.1.90 的灯带扫描与只读探测修复",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261216-yplus-player-5.1.90-r2",
-      "apkUrl": "https://aka.doubaocdn.com/s/sqm7UKfZol",
-      "version": "5.1.90",
-      "sha256": "de021d9dc9ee59c11253a242c360ad2dfca3d36f1ee9110fee47b8d5bb713128",
-      "pushTime": "2026-12-16 21:05",
+      "seed": "20261216-yplus-player-5.1.91",
+      "apkUrl": "https://aka.doubaocdn.com/s/FI4jDhbIaW",
+      "version": "5.1.91",
+      "sha256": "341fb840c8441db50c40bc5b9fd29844dccc4b27357603e49c5b0df6d9c9a717",
+      "pushTime": "2026-12-16 21:32",
       "mode": "auto"
     }
   ]
