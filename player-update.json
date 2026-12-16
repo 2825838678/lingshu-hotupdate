@@ -1,18 +1,20 @@
 {
-  "seed": "20261216-yplus-player-5.1.88",
-  "apkUrl": "https://aka.doubaocdn.com/s/UkTSp7Kp0u",
-  "version": "5.1.88",
-  "pushTime": "2026-12-16 18:35",
+  "seed": "20261216-yplus-player-5.1.89",
+  "apkUrl": "https://aka.doubaocdn.com/s/up0gD9bn8o",
+  "version": "5.1.89",
+  "sha256": "a8bd272e2c021eff4f705974c7739e0a32059b4290fc48b141d2aa89e3ebeb3e",
+  "pushTime": "2026-12-16 20:33",
   "mode": "auto",
-  "note": "5.1.88 收口：统一身份映射层 Identity（MediaSession/MediaController/平台签名走宿主真实包）、USB 挂载广播即时失效旧索引、蓝牙扫描超时 4 秒冷却；宿主 1.2.31 同步修复显式用户 Context、服务启动节流、无障碍界面授权闸门",
+  "note": "5.1.89 安全与状态机收口：舞台显式状态机与失败清理、WebViewBootstrap 冷却重试与校验、Identity 身份审计、在线播放自动退避重试、封面缓存原子写+LRU、扫描器状态机与索引版本、音效会话打分与固定采样率、只读 APK ContentProvider、日志上传脱敏",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261216-yplus-player-5.1.88",
-      "apkUrl": "https://aka.doubaocdn.com/s/UkTSp7Kp0u",
-      "version": "5.1.88",
-      "pushTime": "2026-12-16 18:35",
+      "seed": "20261216-yplus-player-5.1.89",
+      "apkUrl": "https://aka.doubaocdn.com/s/up0gD9bn8o",
+      "version": "5.1.89",
+      "sha256": "a8bd272e2c021eff4f705974c7739e0a32059b4290fc48b141d2aa89e3ebeb3e",
+      "pushTime": "2026-12-16 20:33",
       "mode": "auto"
     }
   ]
