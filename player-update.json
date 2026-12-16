@@ -1,18 +1,18 @@
 {
-  "seed": "20261216-yplus-player-5.1.84",
-  "apkUrl": "https://aka.doubaocdn.com/s/CYKfRHiOGp",
-  "version": "5.1.84",
-  "pushTime": "2026-12-16 10:52",
+  "seed": "20261216-yplus-player-5.1.85",
+  "apkUrl": "https://aka.doubaocdn.com/s/d0rqReVF9D",
+  "version": "5.1.85",
+  "pushTime": "2026-12-16 15:20",
   "mode": "auto",
-  "note": "5.1.84 一体全功能版：车机经宿主内部虚拟安装更新（BlackBox installPackageAsUser），不触发系统安装器/CAEDC",
+  "note": "5.1.85 热更验证版（versionCode 5094→5095，仅版本号+1）：车机经宿主内部虚拟安装更新（BlackBox installPackageAsUser），不触发系统安装器/CAEDC",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261216-yplus-player-5.1.84",
-      "apkUrl": "https://aka.doubaocdn.com/s/CYKfRHiOGp",
-      "version": "5.1.84",
-      "pushTime": "2026-12-16 10:52",
+      "seed": "20261216-yplus-player-5.1.85",
+      "apkUrl": "https://aka.doubaocdn.com/s/d0rqReVF9D",
+      "version": "5.1.85",
+      "pushTime": "2026-12-16 15:20",
       "mode": "auto"
     }
   ]
