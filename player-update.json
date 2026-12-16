@@ -1,18 +1,18 @@
 {
-  "seed": "20261216-yplus-player-5.1.87b",
-  "apkUrl": "https://aka.doubaocdn.com/s/K4XTxrdvqq",
-  "version": "5.1.87",
-  "pushTime": "2026-12-16 18:08",
+  "seed": "20261216-yplus-player-5.1.88",
+  "apkUrl": "https://aka.doubaocdn.com/s/UkTSp7Kp0u",
+  "version": "5.1.88",
+  "pushTime": "2026-12-16 18:35",
   "mode": "auto",
-  "note": "5.1.87 全面检查整改：uid1000 WebView 预置+失败可重试、媒体播控改宿主包身份、禁用 file:// 跨应用、封面缓存重建、日志粘贴重试、平台签名探测修正",
+  "note": "5.1.88 收口：统一身份映射层 Identity（MediaSession/MediaController/平台签名走宿主真实包）、USB 挂载广播即时失效旧索引、蓝牙扫描超时 4 秒冷却；宿主 1.2.31 同步修复显式用户 Context、服务启动节流、无障碍界面授权闸门",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261216-yplus-player-5.1.87b",
-      "apkUrl": "https://aka.doubaocdn.com/s/K4XTxrdvqq",
-      "version": "5.1.87",
-      "pushTime": "2026-12-16 18:08",
+      "seed": "20261216-yplus-player-5.1.88",
+      "apkUrl": "https://aka.doubaocdn.com/s/UkTSp7Kp0u",
+      "version": "5.1.88",
+      "pushTime": "2026-12-16 18:35",
       "mode": "auto"
     }
   ]
