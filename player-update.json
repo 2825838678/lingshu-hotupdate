@@ -1,20 +1,20 @@
 {
-  "seed": "20261216-yplus-player-5.1.91",
-  "apkUrl": "https://aka.doubaocdn.com/s/FI4jDhbIaW",
+  "seed": "20261216-yplus-player-5.1.91-r2",
+  "apkUrl": "https://aka.doubaocdn.com/s/VSugRxCn4Q",
   "version": "5.1.91",
-  "sha256": "341fb840c8441db50c40bc5b9fd29844dccc4b27357603e49c5b0df6d9c9a717",
-  "pushTime": "2026-12-16 21:32",
+  "sha256": "221a88a258e97213312d865f5f508615d335a7c15bd03dc596bef4329988d5af",
+  "pushTime": "2026-12-16 21:36",
   "mode": "auto",
-  "note": "5.1.91：独立非特权渲染进程 + IPC（helper 未装/绑定失败自动回退本地 WebView）；日志回传增加 ntfy.mzte.de 第三实例、c-net/dpaste 整包兜底、30s/2min/10min/30min 重试与 diag_pending 自动补发、明文 latest 落盘，并保留 5.1.90 的灯带扫描与只读探测修复",
+  "note": "5.1.91-r2：补齐待补传文件的分片重组（完整 LSP1 消息保存与重发，不再拆成单行）；独立非特权渲染进程 + IPC（helper 未装/绑定失败自动回退本地 WebView）；日志回传含 ntfy.sh/envs.net/mzte.de 三实例、paste.rs/c-net/dpaste 兜底、30s/2min/10min/30min 退避重试、diag_pending 自动补发与明文 latest 落盘；保留 5.1.90 灯带扫描与只读探测修复",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261216-yplus-player-5.1.91",
-      "apkUrl": "https://aka.doubaocdn.com/s/FI4jDhbIaW",
+      "seed": "20261216-yplus-player-5.1.91-r2",
+      "apkUrl": "https://aka.doubaocdn.com/s/VSugRxCn4Q",
       "version": "5.1.91",
-      "sha256": "341fb840c8441db50c40bc5b9fd29844dccc4b27357603e49c5b0df6d9c9a717",
-      "pushTime": "2026-12-16 21:32",
+      "sha256": "221a88a258e97213312d865f5f508615d335a7c15bd03dc596bef4329988d5af",
+      "pushTime": "2026-12-16 21:36",
       "mode": "auto"
     }
   ]
