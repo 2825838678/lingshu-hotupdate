@@ -1,20 +1,20 @@
 {
-  "seed": "20261216-yplus-player-5.1.89",
-  "apkUrl": "https://aka.doubaocdn.com/s/up0gD9bn8o",
-  "version": "5.1.89",
-  "sha256": "a8bd272e2c021eff4f705974c7739e0a32059b4290fc48b141d2aa89e3ebeb3e",
-  "pushTime": "2026-12-16 20:33",
+  "seed": "20261216-yplus-player-5.1.90",
+  "apkUrl": "https://aka.doubaocdn.com/s/2uVz9Fb2NU",
+  "version": "5.1.90",
+  "sha256": "07b5d28deb423cfa52da873d6a8c3b541e177c59cc96da1d3e49027807f79ecc",
+  "pushTime": "2026-12-16 21:02",
   "mode": "auto",
-  "note": "5.1.89 安全与状态机收口：舞台显式状态机与失败清理、WebViewBootstrap 冷却重试与校验、Identity 身份审计、在线播放自动退避重试、封面缓存原子写+LRU、扫描器状态机与索引版本、音效会话打分与固定采样率、只读 APK ContentProvider、日志上传脱敏",
+  "note": "5.1.90 氛围灯带与小蓝灯取证：BLE 扫描改为无过滤（修复 Android 14 两轮 n=0 扫不到灯带）、广播名自动对齐 MELK/ELK-BLEDOM/Triones 协议、去掉扫描冷却；小蓝灯只读探测压缩 250 行内，输出全部 CarProperty 紧凑表、候选包 APK 路径、car_service 属性命令与厂商配置命中",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261216-yplus-player-5.1.89",
-      "apkUrl": "https://aka.doubaocdn.com/s/up0gD9bn8o",
-      "version": "5.1.89",
-      "sha256": "a8bd272e2c021eff4f705974c7739e0a32059b4290fc48b141d2aa89e3ebeb3e",
-      "pushTime": "2026-12-16 20:33",
+      "seed": "20261216-yplus-player-5.1.90",
+      "apkUrl": "https://aka.doubaocdn.com/s/2uVz9Fb2NU",
+      "version": "5.1.90",
+      "sha256": "07b5d28deb423cfa52da873d6a8c3b541e177c59cc96da1d3e49027807f79ecc",
+      "pushTime": "2026-12-16 21:02",
       "mode": "auto"
     }
   ]
