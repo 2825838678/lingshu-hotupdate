@@ -20,10 +20,10 @@
     {
       "id": "vehicle",
       "pkg": "com.shen.vehicle",
-      "seed": "20261217-lingshu-vehicle-1.0.0",
-      "apkUrl": "https://aka.doubaocdn.com/s/ekLAuNVJkp",
+      "seed": "20261217-lingshu-vehicle-1.0.0-r2",
+      "apkUrl": "https://aka.doubaocdn.com/s/xiOICZTHNU",
       "version": "1.0.0",
-      "sha256": "fccfa43f2a5883be031e8d552565e0af931446ad9bb0dcb0eed01aa8ddf735c5",
+      "sha256": "b4a3e2be2ba0ed969e6b08393b2c3c4d883e5108ef24acefcee46636eb9af794",
       "pushTime": "2026-12-17 16:10",
       "mode": "auto"
     }
