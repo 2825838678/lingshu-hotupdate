@@ -1,20 +1,20 @@
 {
-  "seed": "20261217-yplus-player-5.1.98",
-  "apkUrl": "https://aka.doubaocdn.com/s/LGYsDXD3nL",
-  "version": "5.1.98",
-  "sha256": "f5c5fb89e33bc62070c3aa0e4d4c9701af3a1a12826d56b669004a823924f740",
-  "pushTime": "2026-12-17 14:10",
+  "seed": "20261217-yplus-player-5.1.99",
+  "apkUrl": "https://aka.doubaocdn.com/s/tDo8TYJmY8",
+  "version": "5.1.99",
+  "sha256": "d00da91e9efa82f36b3755cdf842816370bf0e1e471bb2c1937a13c3d3a182ee",
+  "pushTime": "2026-12-17 14:18",
   "mode": "auto",
-  "note": "5.1.98：车控独立到宿主（1.2.34）——播放器默认走宿主灯控，只发送低/中/高音频能量+鼓点+封面主色（MSG_AUDIO），灯效曲线/亮度/空闲呼吸/屏幕亮度底座由宿主 LightFx 计算；播放器连上宿主后不再用自身默认开关覆盖宿主状态；兼容旧宿主（不支持 MSG_AUDIO 时回退本机算帧）；独立手机无宿主时仍直连 BLE。",
+  "note": "5.1.99：小蓝灯独立到宿主（1.2.35）——播放器移除启动及手动回传时的 VehicleProbe 车辆/小蓝灯探针，CarProperty/服务/候选包取证统一由宿主「小蓝灯探针」完成并随宿主诊断回传；播放器只回传自身日志；配合宿主1.2.34/1.2.35车控（氛围灯带+小蓝灯）完全独立于播放器。",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261217-yplus-player-5.1.98",
-      "apkUrl": "https://aka.doubaocdn.com/s/LGYsDXD3nL",
-      "version": "5.1.98",
-      "sha256": "f5c5fb89e33bc62070c3aa0e4d4c9701af3a1a12826d56b669004a823924f740",
-      "pushTime": "2026-12-17 14:10",
+      "seed": "20261217-yplus-player-5.1.99",
+      "apkUrl": "https://aka.doubaocdn.com/s/tDo8TYJmY8",
+      "version": "5.1.99",
+      "sha256": "d00da91e9efa82f36b3755cdf842816370bf0e1e471bb2c1937a13c3d3a182ee",
+      "pushTime": "2026-12-17 14:18",
       "mode": "auto"
     }
   ]
