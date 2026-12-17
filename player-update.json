@@ -1,20 +1,20 @@
 {
-  "seed": "20261216-yplus-player-5.1.91-r2",
-  "apkUrl": "https://aka.doubaocdn.com/s/VSugRxCn4Q",
-  "version": "5.1.91",
-  "sha256": "221a88a258e97213312d865f5f508615d335a7c15bd03dc596bef4329988d5af",
-  "pushTime": "2026-12-16 21:36",
+  "seed": "20261217-yplus-player-5.1.96",
+  "apkUrl": "https://aka.doubaocdn.com/s/N26Ygw8PFo",
+  "version": "5.1.96",
+  "sha256": "bc1cbd4a0b7f2f4eee5570ddf784736e04affd3658d1c533ddd1723714664dbd",
+  "pushTime": "2026-12-17 11:42",
   "mode": "auto",
-  "note": "5.1.91-r2：补齐待补传文件的分片重组（完整 LSP1 消息保存与重发，不再拆成单行）；独立非特权渲染进程 + IPC（helper 未装/绑定失败自动回退本地 WebView）；日志回传含 ntfy.sh/envs.net/mzte.de 三实例、paste.rs/c-net/dpaste 兜底、30s/2min/10min/30min 退避重试、diag_pending 自动补发与明文 latest 落盘；保留 5.1.90 灯带扫描与只读探测修复",
+  "note": "5.1.96：天气档新增「左上角天气信息 · 显示/隐藏」参数（HUD 调节与外观面板均可切换、按档独立保存、WebView/桥接全量重放/原生兜底三处同步）；天气定位优先读取车机 GPS/网络定位，内置天气缓存/provider 完整数据优先采用（只读探测日志 WX car），拿不到再由车机自身联网直取 Open-Meteo/wttr.in；含 5.1.95 天气动态舞台重构与 5.1.94 日志回传/版本清单修复",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261216-yplus-player-5.1.91-r2",
-      "apkUrl": "https://aka.doubaocdn.com/s/VSugRxCn4Q",
-      "version": "5.1.91",
-      "sha256": "221a88a258e97213312d865f5f508615d335a7c15bd03dc596bef4329988d5af",
-      "pushTime": "2026-12-16 21:36",
+      "seed": "20261217-yplus-player-5.1.96",
+      "apkUrl": "https://aka.doubaocdn.com/s/N26Ygw8PFo",
+      "version": "5.1.96",
+      "sha256": "bc1cbd4a0b7f2f4eee5570ddf784736e04affd3658d1c533ddd1723714664dbd",
+      "pushTime": "2026-12-17 11:42",
       "mode": "auto"
     }
   ]
