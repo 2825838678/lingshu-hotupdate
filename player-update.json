@@ -1,20 +1,20 @@
 {
-  "seed": "20261217-yplus-player-5.1.97",
-  "apkUrl": "https://aka.doubaocdn.com/s/KyVoRD1SJP",
-  "version": "5.1.97",
-  "sha256": "55f3265f62672bc02a255a71aeb1c6f82da310e789c34732977099af3cbde8f5",
-  "pushTime": "2026-12-17 12:35",
+  "seed": "20261217-yplus-player-5.1.98",
+  "apkUrl": "https://aka.doubaocdn.com/s/LGYsDXD3nL",
+  "version": "5.1.98",
+  "sha256": "f5c5fb89e33bc62070c3aa0e4d4c9701af3a1a12826d56b669004a823924f740",
+  "pushTime": "2026-12-17 14:10",
   "mode": "auto",
-  "note": "5.1.97：车机天气源全量只读探测——全表扫描 Settings 天气/温度/城市类缓存、扩展系统属性/getprop 关键词、枚举所有已安装包 Provider authority、只读查询系统设置/服务/Provider 清单；车机天气 JSON 支持嵌套 data/weather/current、中文键名、带°C单位温度及按明确天气文字映射天气码（不凭温度猜天气）；日志输出 WX car setting/getprop/auth/sh/provider 命中行；沿用 5.1.96 天气信息隐藏开关与 GPS/车机天气优先、Open-Meteo/wttr 兜底",
+  "note": "5.1.98：车控独立到宿主（1.2.34）——播放器默认走宿主灯控，只发送低/中/高音频能量+鼓点+封面主色（MSG_AUDIO），灯效曲线/亮度/空闲呼吸/屏幕亮度底座由宿主 LightFx 计算；播放器连上宿主后不再用自身默认开关覆盖宿主状态；兼容旧宿主（不支持 MSG_AUDIO 时回退本机算帧）；独立手机无宿主时仍直连 BLE。",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261217-yplus-player-5.1.97",
-      "apkUrl": "https://aka.doubaocdn.com/s/KyVoRD1SJP",
-      "version": "5.1.97",
-      "sha256": "55f3265f62672bc02a255a71aeb1c6f82da310e789c34732977099af3cbde8f5",
-      "pushTime": "2026-12-17 12:35",
+      "seed": "20261217-yplus-player-5.1.98",
+      "apkUrl": "https://aka.doubaocdn.com/s/LGYsDXD3nL",
+      "version": "5.1.98",
+      "sha256": "f5c5fb89e33bc62070c3aa0e4d4c9701af3a1a12826d56b669004a823924f740",
+      "pushTime": "2026-12-17 14:10",
       "mode": "auto"
     }
   ]
