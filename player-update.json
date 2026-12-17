@@ -1,20 +1,20 @@
 {
-  "seed": "20261217-yplus-player-5.1.96",
-  "apkUrl": "https://aka.doubaocdn.com/s/N26Ygw8PFo",
-  "version": "5.1.96",
-  "sha256": "bc1cbd4a0b7f2f4eee5570ddf784736e04affd3658d1c533ddd1723714664dbd",
-  "pushTime": "2026-12-17 11:42",
+  "seed": "20261217-yplus-player-5.1.97",
+  "apkUrl": "https://aka.doubaocdn.com/s/KyVoRD1SJP",
+  "version": "5.1.97",
+  "sha256": "55f3265f62672bc02a255a71aeb1c6f82da310e789c34732977099af3cbde8f5",
+  "pushTime": "2026-12-17 12:35",
   "mode": "auto",
-  "note": "5.1.96：天气档新增「左上角天气信息 · 显示/隐藏」参数（HUD 调节与外观面板均可切换、按档独立保存、WebView/桥接全量重放/原生兜底三处同步）；天气定位优先读取车机 GPS/网络定位，内置天气缓存/provider 完整数据优先采用（只读探测日志 WX car），拿不到再由车机自身联网直取 Open-Meteo/wttr.in；含 5.1.95 天气动态舞台重构与 5.1.94 日志回传/版本清单修复",
+  "note": "5.1.97：车机天气源全量只读探测——全表扫描 Settings 天气/温度/城市类缓存、扩展系统属性/getprop 关键词、枚举所有已安装包 Provider authority、只读查询系统设置/服务/Provider 清单；车机天气 JSON 支持嵌套 data/weather/current、中文键名、带°C单位温度及按明确天气文字映射天气码（不凭温度猜天气）；日志输出 WX car setting/getprop/auth/sh/provider 命中行；沿用 5.1.96 天气信息隐藏开关与 GPS/车机天气优先、Open-Meteo/wttr 兜底",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261217-yplus-player-5.1.96",
-      "apkUrl": "https://aka.doubaocdn.com/s/N26Ygw8PFo",
-      "version": "5.1.96",
-      "sha256": "bc1cbd4a0b7f2f4eee5570ddf784736e04affd3658d1c533ddd1723714664dbd",
-      "pushTime": "2026-12-17 11:42",
+      "seed": "20261217-yplus-player-5.1.97",
+      "apkUrl": "https://aka.doubaocdn.com/s/KyVoRD1SJP",
+      "version": "5.1.97",
+      "sha256": "55f3265f62672bc02a255a71aeb1c6f82da310e789c34732977099af3cbde8f5",
+      "pushTime": "2026-12-17 12:35",
       "mode": "auto"
     }
   ]
