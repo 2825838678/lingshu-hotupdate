@@ -1,20 +1,20 @@
 {
-  "seed": "20261217-yplus-player-5.1.99",
-  "apkUrl": "https://aka.doubaocdn.com/s/tDo8TYJmY8",
-  "version": "5.1.99",
-  "sha256": "d00da91e9efa82f36b3755cdf842816370bf0e1e471bb2c1937a13c3d3a182ee",
-  "pushTime": "2026-12-17 14:18",
+  "seed": "20261217-yplus-player-5.1.100",
+  "apkUrl": "https://aka.doubaocdn.com/s/brdIHTbIOU",
+  "version": "5.1.100",
+  "sha256": "20047c945c8adb6d9154cc90246a9bd670dcde56be6d93666cb1ecf1b4956c2d",
+  "pushTime": "2026-12-17 15:22",
   "mode": "auto",
-  "note": "5.1.99：小蓝灯独立到宿主（1.2.35）——播放器移除启动及手动回传时的 VehicleProbe 车辆/小蓝灯探针，CarProperty/服务/候选包取证统一由宿主「小蓝灯探针」完成并随宿主诊断回传；播放器只回传自身日志；配合宿主1.2.34/1.2.35车控（氛围灯带+小蓝灯）完全独立于播放器。",
+  "note": "5.1.100：配合宿主 1.2.37——①「情绪」灯效：播放器把实时能量/鼓点与当前歌曲情绪色 moodColor 发给宿主，节奏起伏 + 随情绪换色；②恢复显式「情绪调音」设置行（EQ 强度与 16 种情绪曲线仍在）；③小蓝灯改由宿主 BlueLightActivity 移植源PLUS 同款 DoubleInteractive 仪表通道（AD_ACCMode/AD_IACCHWAMode）；④宿主新增原厂氛围灯 SW_AMB_* 同步开关。",
   "lanes": [
     {
       "id": "player",
       "pkg": "com.shen.playui",
-      "seed": "20261217-yplus-player-5.1.99",
-      "apkUrl": "https://aka.doubaocdn.com/s/tDo8TYJmY8",
-      "version": "5.1.99",
-      "sha256": "d00da91e9efa82f36b3755cdf842816370bf0e1e471bb2c1937a13c3d3a182ee",
-      "pushTime": "2026-12-17 14:18",
+      "seed": "20261217-yplus-player-5.1.100",
+      "apkUrl": "https://aka.doubaocdn.com/s/brdIHTbIOU",
+      "version": "5.1.100",
+      "sha256": "20047c945c8adb6d9154cc90246a9bd670dcde56be6d93666cb1ecf1b4956c2d",
+      "pushTime": "2026-12-17 15:22",
       "mode": "auto"
     }
   ]
