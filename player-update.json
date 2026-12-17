@@ -5,7 +5,7 @@
   "sha256": "20047c945c8adb6d9154cc90246a9bd670dcde56be6d93666cb1ecf1b4956c2d",
   "pushTime": "2026-12-17 15:22",
   "mode": "auto",
-  "note": "5.1.100：配合宿主 1.2.37——①「情绪」灯效：播放器把实时能量/鼓点与当前歌曲情绪色 moodColor 发给宿主，节奏起伏 + 随情绪换色；②恢复显式「情绪调音」设置行（EQ 强度与 16 种情绪曲线仍在）；③小蓝灯改由宿主 BlueLightActivity 移植源PLUS 同款 DoubleInteractive 仪表通道（AD_ACCMode/AD_IACCHWAMode）；④宿主新增原厂氛围灯 SW_AMB_* 同步开关。",
+  "note": "独立车控车道 vehicle 1.0.0：com.shen.vehicle（宿主多车道热更，无需重装宿主）。①小蓝灯独立点亮：不校验 P 挡/车速，行驶中可自由开启，切后台保持；②原厂氛围灯音乐律动：独立抓 REMOTE_SUBMIX/Visualizer，55-6200Hz 五频段 + 鼓点，按情绪实时变色，约 9Hz 写 SW_AMB_COLOR1/2 与亮度，关闭恢复原值。原 player 车道 5.1.100 不变。",
   "lanes": [
     {
       "id": "player",
@@ -15,6 +15,16 @@
       "version": "5.1.100",
       "sha256": "20047c945c8adb6d9154cc90246a9bd670dcde56be6d93666cb1ecf1b4956c2d",
       "pushTime": "2026-12-17 15:22",
+      "mode": "auto"
+    },
+    {
+      "id": "vehicle",
+      "pkg": "com.shen.vehicle",
+      "seed": "20261217-lingshu-vehicle-1.0.0",
+      "apkUrl": "https://aka.doubaocdn.com/s/ekLAuNVJkp",
+      "version": "1.0.0",
+      "sha256": "fccfa43f2a5883be031e8d552565e0af931446ad9bb0dcb0eed01aa8ddf735c5",
+      "pushTime": "2026-12-17 16:10",
       "mode": "auto"
     }
   ]
