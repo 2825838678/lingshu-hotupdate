@@ -3,11 +3,11 @@
   "seed": "20261225-lingshu-cluster-theme-delta-demo",
   "version": "1.3.0-delta-demo",
   "packId": "lingshu-cluster-theme-delta-demo-20261225",
-  "packUrl": "https://aka.doubaocdn.com/s/Wp666pFmxv",
+  "packUrl": "https://github.com/2825838678/lingshu-hotupdate/releases/download/hotupdate-20261225/lingshu-cluster-theme-delta-demo-1.3.0.zip",
   "sha256": "e6c9bf0fe177228ece7c54fdf5ff90e556a8de9821245e846c19a1473adc8ef2",
   "bytes": 274942,
   "minHostCode": 125,
   "minHostApi": 1026,
   "pushTime": "2026-12-25 13:14",
-  "notes": "差异热更演示包（delta demo）：相对主题资源包 1.2.1 只含改动主题 cluster-theme/bt 的 3 个文件（manifest.json version 改 1.3.0-delta-demo、plate.webp、preview.webp），其余主题与 shared 资源沿用宿主内置；用于手动填地址验证 reshub 1.0.2 只推改动文件与热更层优先规则（ClusterThemeSpec.resolveSpec 要求热更 manifest 同目录存在 plate 才生效，故差异包至少带 manifest+plate）。"
+  "notes": "差异热更演示包（delta demo）：相对主题资源包 1.2.1 只含改动主题 cluster-theme/bt 的 3 个文件（manifest.json version 改 1.3.0-delta-demo、plate.webp、preview.webp），其余主题与 shared 资源沿用宿主内置；用于手动填地址验证 reshub 1.0.2 只推改动文件与热更层优先规则（ClusterThemeSpec.resolveSpec 要求热更 manifest 同目录存在 plate 才生效，故差异包至少带 manifest+plate）。（2026-12-25 托管迁移：packUrl 由 aka 短链改为 GitHub Release hotupdate-20261225 长期地址，sha256/bytes 不变）"
 }
