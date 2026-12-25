@@ -5,7 +5,7 @@
   "sha256": "20047c945c8adb6d9154cc90246a9bd670dcde56be6d93666cb1ecf1b4956c2d",
   "pushTime": "2026-12-17 15:22",
   "mode": "auto",
-  "note": "独立车控车道 vehicle 1.0.0：com.shen.vehicle（宿主多车道热更，无需重装宿主）。①小蓝灯独立点亮：不校验 P 挡/车速，行驶中可自由开启，切后台保持；②原厂氛围灯音乐律动：独立抓 REMOTE_SUBMIX/Visualizer，55-6200Hz 五频段 + 鼓点，按情绪实时变色，约 9Hz 写 SW_AMB_COLOR1/2 与亮度，关闭恢复原值。③原厂颜色按源PLUS 255 色调色板索引（1..255）精确映射，含宿主旧版 800ms 双写覆盖毫秒级纠回。原 player 车道 5.1.100 不变。",
+  "note": "2026-12-25 多车道清单更新（宿主 r8.19 / 灯控 1.1.6）：①reshub 车道 1.0.1→1.0.2（versionCode 3）：ResourceEngine.extractAndVerify 单文件容错——单个文件大小/SHA-256/JSON 校验失败只删该文件并记 SkippedFile 与 skippedCount/skippedPaths，其余文件照常生效，全失败才放弃整包；②新增 clustertheme 车道 1.0.3（versionCode 4，com.shen.lingshu.clustertheme，minHostApi 1026，与原 20261221 清单一致）；③player 5.1.100、vehicle 1.0.0-r3 不变；④灯控 lightcenter 1.1.6 不进本清单：它是 sharedUserId=android.uid.system 的真实安装插件，只由宿主 PluginInstaller.ensureLightcenterFromBundled 从 assets 内嵌包升装（r8.19 已内嵌 1.1.6，LIGHTCENTER_REQUIRED=116），HotUpdateManager 车道走 BoxRepository.installApk（BlackBox 虚拟安装），装不了系统 uid 插件。",
   "lanes": [
     {
       "id": "player",
@@ -26,6 +26,28 @@
       "sha256": "52df77c2d493779118f29f5d3347b44ddec6e26fbe5dfd3b719df76e14b078bb",
       "pushTime": "2026-12-17 16:10",
       "mode": "auto"
+    },
+    {
+      "id": "reshub",
+      "pkg": "com.shen.lingshu.reshub",
+      "seed": "20261225-lingshu-reshub-1.0.2-r1",
+      "apkUrl": "https://aka.doubaocdn.com/s/134suqoWn2",
+      "version": "1.0.2",
+      "sha256": "dcaf3f29b3c376772a3294180b3dfa8bd074ec6245b9888e1ec8f8b223078c2d",
+      "pushTime": "2026-12-25 13:14",
+      "mode": "auto",
+      "minHostApi": 1024
+    },
+    {
+      "id": "clustertheme",
+      "pkg": "com.shen.lingshu.clustertheme",
+      "seed": "20261221-lingshu-clustertheme-1.0.3",
+      "apkUrl": "https://aka.doubaocdn.com/s/SBCDPuclUC",
+      "version": "1.0.3",
+      "sha256": "e520a3045ef706318e73261d8964e5da144ed9853393d1c45dc0a3dcccdb7efd",
+      "pushTime": "2026-12-21 20:10",
+      "mode": "auto",
+      "minHostApi": 1026
     }
   ]
 }
