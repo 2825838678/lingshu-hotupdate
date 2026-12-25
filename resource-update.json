@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "seed": "20261221-lingshu-cluster-theme-1.2.1",
+  "version": "1.2.1",
+  "packId": "lingshu-cluster-theme-20261221",
+  "packUrl": "https://aka.doubaocdn.com/s/J9BCk4sCIV",
+  "sha256": "ed27d82fd7f3cf9d95e86771a0e98f15494ec72d562d4292dc7b36a5afc7fafb",
+  "bytes": 1010420,
+  "minHostCode": 125,
+  "minHostApi": 1026,
+  "pushTime": "2026-12-21 20:10",
+  "notes": "仪表主题资源包 1.2.1（15 个文件）：四套 v3.2 主题 manifest/底图/预览 + 共享车模 + Orbitron 字体；需宿主 1.2.94+（code 125），热更优先于插件内置。"
+}
