@@ -1,0 +1,19 @@
+{
+  "versionName": "1.2.145",
+  "buildStamp": "2026-12-29T23:51:13Z+7d3215c",
+  "downloadUrl": "https://aka.doubaocdn.com/s/B2RfrTvTVP",
+  "generatedAt": "2026-12-29T23:51:13Z",
+  "note": "r878 固定托管清单（GitHub raw 长期地址）：player 车道 com.lingshu.player 2.1.69-281。APK 直链稳定托管位待补；下载地址暂沿 r861 托管短链，仅作 payload，清单通道默认值已不再使用会过期短链。",
+  "lanes": [
+    {
+      "id": "player",
+      "pkg": "com.lingshu.player",
+      "seed": "2.1.69-281",
+      "version": "2.1.69",
+      "stamp": "r878-host",
+      "downloadUrl": "https://aka.doubaocdn.com/s/B2RfrTvTVP",
+      "sha256": "4e3d8bd0e9bfd5563c13f0229a98f4de182dada0e0184ed3dd83aa350078808c",
+      "size": 23800436
+    }
+  ]
+}
